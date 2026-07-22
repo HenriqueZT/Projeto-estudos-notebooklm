@@ -22,7 +22,7 @@ O objetivo do estudo foi compreender os princípios que orientam sua forma de pe
 - Utilizar o NotebookLM para organizar e sintetizar grandes volumes de informação.
 
 
-# 📖 Fontes utilizadas
+# 📖 Algumas das Fontes utilizadas
 
 ### Artigos
 
